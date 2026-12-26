@@ -1,0 +1,20 @@
+# 블로그 기본 정보: 아래 네 줄을 본인 정보로 바꾸세요.
+title: 이름의 블로그
+author: 이름
+description: 만들면서 배운 것을 기록합니다.
+github_username: your-id
+
+lang: ko
+timezone: Asia/Seoul
+theme: minima
+minima:
+  date_format: "%Y년 %-m월 %-d일"
+
+# 상단 메뉴에 보일 페이지와 순서
+header_pages:
+  - projects.md
+  - about.md
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
